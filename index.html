@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!--
+  Todoist only accepts an https redirect URL for OAuth, but Pace is an iOS app.
+  Host this single file anywhere that serves https (GitHub Pages works), register its
+  address as your Todoist app's OAuth redirect URL, and enter the same address in
+  Pace > Settings > Todoist. It forwards Todoist's response (?code=...&state=...) to
+  the pace:// address that Pace's login sheet listens for.
+
+  The forwarded code is useless without your Client Secret, which never leaves the phone.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Returning to Pace</title>
+  <script>
+    // Preserves the query string: pace://todoist?code=...&state=...
+    window.location.replace("pace://todoist" + window.location.search);
+  </script>
+</head>
+<body style="font-family: -apple-system, sans-serif; padding: 2rem;">
+  <p>Returning to Pace…</p>
+  <p><a href="pace://todoist">Tap here if Pace doesn't open.</a></p>
+</body>
+</html>
