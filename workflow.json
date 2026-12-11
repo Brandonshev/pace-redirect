@@ -1,0 +1,14 @@
+{
+  "id": "pace-redirect",
+  "name": "pace-redirect",
+  "kind": "app",
+  "runsOn": "github-pages",
+  "repo": "Brandonshev/pace-redirect",
+  "emits": [],
+  "listens": [],
+  "settings": {
+    "type": "object",
+    "properties": {}
+  },
+  "risk": {}
+}
